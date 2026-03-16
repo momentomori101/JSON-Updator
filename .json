@@ -1,0 +1,806 @@
+{
+    "messageId": "510930ed-999f-67x1-ada3-11ab9ae0db99",
+    "messageType": "EVENT",
+    "sendingAppId": "GPS",
+    "sendTimeStamp": "2024-05-16T06:05:20.219Z",
+    "resendIndicator": false,
+    "p3Id": "617YXXXA5L7B",
+    "msgUniqueId": "617YXXXA5L7B",
+    "eventMessage": {
+        "sourceFeed": "GXP",
+        "sourceSystem": "P3_GRAPHITE",
+        "paymentSender": "H2H",
+        "eventDateTime": "2024-05-16T06:00:18.262Z",
+        "paymentStatus": "COMPLETED",
+        "paymentSubStatus": "COMPLTD",
+        "gpsState": "Completed",
+        "gpsSubState": "InstructionCompleted",
+        "versionId": 17,
+        "clientStatusRef": 201,
+        "statusCode": "Completed",
+        "statusText": "InstructionCompleted",
+        "subStatusText": "InstructionCompleted",
+        "forwardingAppId": "",
+        "receiver": "CITI0100000",
+        "msgFormatType": "PROPRIETARY",
+        "paymentValueInd": "L",
+        "initiationDate": "2024-05-16T01:35:39.000Z",
+        "createDateTime": "2024-05-16T05:59:58.443Z",
+        "txnProcDate": "2024-05-16",
+        "txnValueDate": "2024-05-16",
+        "msgUuid": "617YXXXA5L7B",
+        "procesingBranchId": "648",
+        "procesingDept": "",
+        "originatingDept": "",
+        "payDepInd": "P",
+        "stpIndicator": "STP",
+        "doddFrankFlag": "",
+        "doddFrankRemitId": "",
+        "templateId": "",
+        "reqExeDate": "2024-05-16",
+        "txnAmountCcy": "INR",
+        "txnAmount": 189526,
+        "unitCcy": "",
+        "quoteCcy": "",
+        "rateType": "",
+        "indicativeActualInd": "",
+        "crDrAmtFixedInd": "",
+        "fxContractId": "",
+        "payLocation": "",
+        "visibleRateTradeId": "",
+        "visibleRateGFCId": "",
+        "clientAcronym": "",
+        "liquiditySourceId": "",
+        "fxAutoConvertResp": "",
+        "creditFacilityType": "",
+        "timeIndication": [],
+        "priority": "",
+        "serviceLevel": "NURG",
+        "paymentType": "RCDT",
+        "tranType": "DMCT",
+        "instructedCcy": "INR",
+        "instructedAmount": 189526,
+        "debitCcy": "INR",
+        "debitAmount": 189526,
+        "debitAccountId": "1000000343",
+        "creditCcy": "INR",
+        "creditAmount": 189526,
+        "creditAccountId": "1079600029",
+        "baseCcy": "USD",
+        "baseAmount": 2269.95291,
+        "senderId": "CHAS0INBX01",
+        "orderingCustomer": {
+            "partyId": [
+                {
+                    "idName": "",
+                    "idDomain": "ACID",
+                    "idCategory": "OTHR",
+                    "AccountType": "DDA",
+                    "AccountCcy": "",
+                    "id": "",
+                    "schemeName": "",
+                    "schemeNameFormat": "",
+                    "issuer": ""
+                }
+            ],
+            "name": "Ordering Customer Name",
+            "vamEntityName": "",
+            "llName": "",
+            "tranLlName": "",
+            "address": {
+                "AdrLine": [
+                    "XX XXXXX XXX, XXX D X10, XXX XXX 65"
+                ],
+                "llAdrLine": [],
+                "tranLlAdrLine": [],
+                "Country": "",
+                "llCountry": "",
+                "tranLlCountry": ""
+            },
+            "placeOfBirth": "",
+            "dateOfBirth": "",
+            "countryOfResidence": "",
+            "structuredAddress": {
+                "buildingName": "",
+                "cityName": "MUMBAI SUBURBAN",
+                "streetName": "",
+                "buildingNbr": "",
+                "countrySubDivisionName": "MH",
+                "postalCode": "400063",
+                "country": "IN",
+                "departmentName": "",
+                "subDepartmentName": "",
+                "addrType": "",
+                "floor": "",
+                "postBox": "",
+                "room": "",
+                "townName": "MUMBAI SUBURBAN",
+                "townLocationName": "",
+                "districtName": ""
+            }
+        },
+        "orderingBank": {
+            "partyId": [
+                {
+                    "idName": "",
+                    "idDomain": "FIID",
+                    "idCategory": "SWF",
+                    "AccountType": "",
+                    "AccountCcy": "",
+                    "id": "CHASINBXXXX",
+                    "schemeName": "",
+                    "schemeNameFormat": "",
+                    "issuer": ""
+                },
+                {
+                    "idName": "",
+                    "idDomain": "FIID",
+                    "idCategory": "NCLC",
+                    "AccountType": "",
+                    "AccountCcy": "",
+                    "id": "CHAS0INBX01",
+                    "schemeName": "IN_NEFT",
+                    "schemeNameFormat": "",
+                    "issuer": ""
+                }
+            ],
+            "name": "XX XXXXXX XXXX RTGS-HO",
+            "llName": "",
+            "tranLlName": "",
+            "placeOfBirth": "",
+            "dateOfBirth": "",
+            "countryOfResidence": "",
+            "structuredAddress": {
+                "buildingName": "",
+                "cityName": "",
+                "streetName": "",
+                "buildingNbr": "",
+                "countrySubDivisionName": "",
+                "postalCode": "",
+                "country": "IN",
+                "departmentName": "",
+                "subDepartmentName": "",
+                "addrType": "",
+                "floor": "",
+                "postBox": "",
+                "room": "",
+                "townName": "",
+                "townLocationName": "",
+                "districtName": ""
+            }
+        },
+        "beneficiaryBank": {
+            "partyId": [
+                {
+                    "idName": "",
+                    "idDomain": "FIID",
+                    "idCategory": "NCLC",
+                    "AccountType": "",
+                    "AccountCcy": "",
+                    "id": "CITI0100000",
+                    "schemeName": "IN_NEFT",
+                    "schemeNameFormat": "",
+                    "issuer": ""
+                }
+            ],
+            "name": "CITI BANK FORT",
+            "llName": "",
+            "tranLlName": "",
+            "placeOfBirth": "",
+            "dateOfBirth": "",
+            "countryOfResidence": "",
+            "structuredAddress": {
+                "buildingName": "",
+                "cityName": "",
+                "streetName": "",
+                "buildingNbr": "",
+                "countrySubDivisionName": "",
+                "postalCode": "",
+                "country": "IN",
+                "departmentName": "",
+                "subDepartmentName": "",
+                "addrType": "",
+                "floor": "",
+                "postBox": "",
+                "room": "",
+                "townName": "",
+                "townLocationName": "",
+                "districtName": ""
+            }
+        },
+        "beneficiary": {
+            "partyId": [
+                {
+                    "idName": "",
+                    "idDomain": "ACID",
+                    "idCategory": "PRPY",
+                    "AccountType": "DDA",
+                    "AccountCcy": "",
+                    "id": "111789006",
+                    "schemeName": "VIRTUAL_REFERENCE_NUMBER",
+                    "schemeNameFormat": "",
+                    "issuer": ""
+                },
+                {
+                    "idName": "",
+                    "idDomain": "ACID",
+                    "idCategory": "OTHR",
+                    "AccountType": "DDA",
+                    "AccountCcy": "",
+                    "id": "5622415514",
+                    "schemeName": "",
+                    "schemeNameFormat": "",
+                    "issuer": ""
+                }
+            ],
+            "name": "XXXXX XXXXXXXXXX A/C - MUMBAI",
+            "vamEntityName": "",
+            "llName": "",
+            "tranLlName": "",
+            "placeOfBirth": "",
+            "dateOfBirth": "",
+            "countryOfResidence": "",
+            "structuredAddress": {
+                "buildingName": "",
+                "cityName": "MUMBAI",
+                "streetName": "XXXXXXXXX XXXXXX XXXXXXXXXXX XXXXX",
+                "buildingNbr": "",
+                "countrySubDivisionName": "13",
+                "postalCode": "400604",
+                "country": "IN",
+                "departmentName": "",
+                "subDepartmentName": "",
+                "addrType": "",
+                "floor": "",
+                "postBox": "",
+                "room": "",
+                "townName": "MUMBAI",
+                "townLocationName": "",
+                "districtName": ""
+            }
+        },
+        "instructingAgent": {
+            "partyId": [
+                {
+                    "idName": "",
+                    "idDomain": "FIID",
+                    "idCategory": "NCLC",
+                    "AccountType": "",
+                    "AccountCcy": "",
+                    "id": "CHAS0INBX01",
+                    "schemeName": "IN_NEFT",
+                    "schemeNameFormat": "",
+                    "issuer": ""
+                }
+            ],
+            "name": "",
+            "llName": "",
+            "tranLlName": "",
+            "placeOfBirth": "",
+            "dateOfBirth": "",
+            "countryOfResidence": ""
+        },
+        "instructedAgent": {
+            "partyId": [
+                {
+                    "idName": "",
+                    "idDomain": "FIID",
+                    "idCategory": "NCLC",
+                    "AccountType": "",
+                    "AccountCcy": "",
+                    "id": "CITI0100000",
+                    "schemeName": "IN_NEFT",
+                    "schemeNameFormat": "",
+                    "issuer": ""
+                }
+            ],
+            "name": "",
+            "llName": "",
+            "tranLlName": "",
+            "placeOfBirth": "",
+            "dateOfBirth": "",
+            "countryOfResidence": ""
+        },
+        "initiatingParty": {
+            "partyId": [
+                {
+                    "idName": "",
+                    "idDomain": "ORGID",
+                    "idCategory": "PRPY",
+                    "AccountType": "",
+                    "AccountCcy": "",
+                    "id": "OFSAPAC",
+                    "schemeName": "CLIENTID",
+                    "schemeNameFormat": "",
+                    "issuer": ""
+                }
+            ],
+            "name": "",
+            "llName": "",
+            "tranLlName": "",
+            "placeOfBirth": "",
+            "dateOfBirth": "",
+            "countryOfResidence": ""
+        },
+        "client": {
+            "partyId": [
+                {
+                    "idName": "",
+                    "idDomain": "ACID",
+                    "idCategory": "OTHR",
+                    "AccountType": "DDA",
+                    "AccountCcy": "",
+                    "id": "1000000343",
+                    "schemeName": "",
+                    "schemeNameFormat": "",
+                    "issuer": ""
+                }
+            ],
+            "name": "Ordering Customer Name",
+            "llName": "",
+            "tranLlName": "",
+            "address": {
+                "AdrLine": [
+                    "XX XXXXX XXX, XXX D X10, XXX XXX 65"
+                ],
+                "llAdrLine": [],
+                "tranLlAdrLine": [],
+                "Country": "",
+                "llCountry": "",
+                "tranLlCountry": ""
+            },
+            "placeOfBirth": "",
+            "dateOfBirth": "",
+            "countryOfResidence": "",
+            "structuredAddress": {
+                "buildingName": "",
+                "cityName": "MUMBAI SUBURBAN",
+                "streetName": "",
+                "buildingNbr": "",
+                "countrySubDivisionName": "MH",
+                "postalCode": "400063",
+                "country": "IN",
+                "departmentName": "",
+                "subDepartmentName": "",
+                "addrType": "",
+                "floor": "",
+                "postBox": "",
+                "room": "",
+                "townName": "MUMBAI SUBURBAN",
+                "townLocationName": "",
+                "districtName": ""
+            }
+        },
+        "instructionForNextAgent": [],
+        "processingBranchBIC": "CHASINBX",
+        "purposeOfPayment": "OTHR",
+        "paymentDetails": [
+            "INVREF-MHA90001M0000497",
+            "INVREF-MHA90002M0000503",
+            "INVREF-MHA90003M0000509",
+            "INVREF-MHD90004M0000001"
+        ],
+        "llPaymentDetails": [
+            "INVREF-MHA90001M0000497",
+            "INVREF-MHA90002M0000503",
+            "INVREF-MHA90003M0000509",
+            "INVREF-MHD90004M0000001"
+        ],
+        "tranlLlPaymentDetails": [],
+        "bankToBankInfo": [],
+        "regulatoryReporting2": [],
+        "sendersRef": "0000154749cb7019",
+        "customerRef": "VBINTAX545003295",
+        "transactionRef": "617YXXXA5L7B",
+        "globalUID": "617YXXXA5L7B",
+        "instructionCodes": [
+            {
+                "instructionCode": "",
+                "additionalInfo": ""
+            }
+        ],
+        "relatedReference": "",
+        "settlement": {
+            "SettlementMethod": "",
+            "acctgEntry": [
+                {
+                    "priorityClientFlag": "",
+                    "crDrIndicator": "DR",
+                    "account": {
+                        "type": "DDA",
+                        "id": "1000000343",
+                        "name": "",
+                        "mailingName1": "",
+                        "mailingName2": "",
+                        "llMailingName1": "",
+                        "llMailingName2": "",
+                        "reportingUnit": "",
+                        "globalBillingIndicator": "Y",
+                        "costCenter": "",
+                        "customerUCN": "",
+                        "customerECI": ""
+                    },
+                    "branchId": "648",
+                    "sapLegalEntity": "3724",
+                    "bicOrAba": "CHASINBX",
+                    "ccy": "INR",
+                    "amount": 189526,
+                    "bookingDate": "2024-05-16",
+                    "valueDate": "2024-05-16",
+                    "postingType": "DRPRIN",
+                    "postingRole": "CLIENT",
+                    "reference": "617YXXXA5L7B14VM34Z4TQ02",
+                    "accountORGNumber": "",
+                    "customerNumber": "0031007360",
+                    "reportingUnit": "",
+                    "businessUnit": "",
+                    "postingStatus": "SENT",
+                    "notifiedTimestamp": "2024-05-16T06:00:02.933Z",
+                    "virtualAccount": ""
+                },
+                {
+                    "priorityClientFlag": "",
+                    "crDrIndicator": "CR",
+                    "account": {
+                        "type": "NOST",
+                        "id": "1079600029",
+                        "name": "",
+                        "mailingName1": "",
+                        "mailingName2": "",
+                        "llMailingName1": "",
+                        "llMailingName2": "",
+                        "reportingUnit": "",
+                        "globalBillingIndicator": "",
+                        "costCenter": "",
+                        "customerUCN": "",
+                        "customerECI": ""
+                    },
+                    "branchId": "648",
+                    "sapLegalEntity": "3724",
+                    "bicOrAba": "CHASINBX",
+                    "ccy": "INR",
+                    "amount": 189526,
+                    "bookingDate": "2024-05-16",
+                    "valueDate": "2024-05-16",
+                    "postingType": "CRPRIN",
+                    "postingRole": "CLEARING",
+                    "reference": "617YXXXA5L7B14VM34Z4TPZP",
+                    "accountORGNumber": "",
+                    "customerNumber": "",
+                    "reportingUnit": "",
+                    "businessUnit": "311420",
+                    "postingStatus": "SENT",
+                    "notifiedTimestamp": "2024-05-16T06:00:07.301Z",
+                    "virtualAccount": ""
+                }
+            ],
+            "messageInfo": [
+                {
+                    "sender": "0000154749cb7019",
+                    "receiver": "CITI0100000",
+                    "messageType": "",
+                    "clearingChannelDomain": "IN_NEFT",
+                    "clearingChannelId": "",
+                    "settlementSLA": "",
+                    "messageId": ""
+                }
+            ],
+            "settlementAccount": ""
+        },
+        "udrlygCusCdtTrfInf": {
+            "bankToBankInfo": []
+        },
+        "auditInfo": [
+            {
+                "operatorId": "",
+                "operatorName": "",
+                "timeStamp": "2024-05-16T05:59:58.995Z",
+                "action": "",
+                "text": "",
+                "activityName": "",
+                "activityInformation": "",
+                "activityNotes": "",
+                "signal": "InstructionInitiated",
+                "subSignal": "InstructionInitiated"
+            },
+            {
+                "operatorId": "",
+                "operatorName": "",
+                "timeStamp": "2024-05-16T05:59:59.016Z",
+                "action": "",
+                "text": "",
+                "activityName": "",
+                "activityInformation": "",
+                "activityNotes": "",
+                "signal": "InstructionQualified",
+                "subSignal": "InstructionQualified"
+            },
+            {
+                "operatorId": "",
+                "operatorName": "",
+                "timeStamp": "2024-05-16T05:59:59.017Z",
+                "action": "",
+                "text": "",
+                "activityName": "",
+                "activityInformation": "",
+                "activityNotes": "",
+                "signal": "FilterCheckPassed",
+                "subSignal": "FilterCheckPassed"
+            },
+            {
+                "operatorId": "",
+                "operatorName": "",
+                "timeStamp": "2024-05-16T05:59:59.074Z",
+                "action": "",
+                "text": "",
+                "activityName": "",
+                "activityInformation": "",
+                "activityNotes": "",
+                "signal": "SanctionsScreeningInitiated",
+                "subSignal": "AwaitingResponse"
+            },
+            {
+                "operatorId": "",
+                "operatorName": "",
+                "timeStamp": "2024-05-16T05:59:59.164Z",
+                "action": "",
+                "text": "",
+                "activityName": "",
+                "activityInformation": "",
+                "activityNotes": "",
+                "signal": "FraudScreening",
+                "subSignal": "AwaitingResponse"
+            },
+            {
+                "operatorId": "",
+                "operatorName": "",
+                "timeStamp": "2024-05-16T06:00:00.788Z",
+                "action": "",
+                "text": "",
+                "activityName": "",
+                "activityInformation": "",
+                "activityNotes": "",
+                "signal": "FraudScreening",
+                "subSignal": "Passed"
+            },
+            {
+                "operatorId": "",
+                "operatorName": "",
+                "timeStamp": "2024-05-16T06:00:02.539Z",
+                "action": "",
+                "text": "",
+                "activityName": "",
+                "activityInformation": "",
+                "activityNotes": "",
+                "signal": "SanctionsScreeningPassed",
+                "subSignal": "SanctionsManualPass"
+            },
+            {
+                "operatorId": "",
+                "operatorName": "",
+                "timeStamp": "2024-05-16T06:00:02.716Z",
+                "action": "",
+                "text": "",
+                "activityName": "",
+                "activityInformation": "",
+                "activityNotes": "",
+                "signal": "FundsControlInitiated",
+                "subSignal": "AwaitingGFCResponse"
+            },
+            {
+                "operatorId": "",
+                "operatorName": "",
+                "timeStamp": "2024-05-16T06:00:02.832Z",
+                "action": "",
+                "text": "",
+                "activityName": "",
+                "activityInformation": "",
+                "activityNotes": "",
+                "signal": "FundsControlPass",
+                "subSignal": "FundsControlPass"
+            },
+            {
+                "operatorId": "",
+                "operatorName": "",
+                "timeStamp": "2024-05-16T06:00:02.933Z",
+                "action": "",
+                "text": "",
+                "activityName": "",
+                "activityInformation": "",
+                "activityNotes": "",
+                "signal": "AccountPostingInitiated",
+                "subSignal": "AwaitingAccountingResponse"
+            },
+            {
+                "operatorId": "",
+                "operatorName": "",
+                "timeStamp": "2024-05-16T06:00:07.188Z",
+                "action": "",
+                "text": "",
+                "activityName": "",
+                "activityInformation": "",
+                "activityNotes": "",
+                "signal": "AccountPostingPassed",
+                "subSignal": "AccountPostingPass"
+            },
+            {
+                "operatorId": "",
+                "operatorName": "",
+                "timeStamp": "2024-05-16T06:00:07.301Z",
+                "action": "",
+                "text": "",
+                "activityName": "",
+                "activityInformation": "",
+                "activityNotes": "",
+                "signal": "AccountPostingInitiated",
+                "subSignal": "AwaitingAccountingResponse"
+            },
+            {
+                "operatorId": "",
+                "operatorName": "",
+                "timeStamp": "2024-05-16T06:00:07.558Z",
+                "action": "",
+                "text": "",
+                "activityName": "",
+                "activityInformation": "",
+                "activityNotes": "",
+                "signal": "Clearing",
+                "subSignal": "AwaitingDispatch"
+            },
+            {
+                "operatorId": "",
+                "operatorName": "",
+                "timeStamp": "2024-05-16T06:00:08.799Z",
+                "action": "",
+                "text": "",
+                "activityName": "",
+                "activityInformation": "",
+                "activityNotes": "",
+                "signal": "AccountPostingPassed",
+                "subSignal": "AccountPostingPass"
+            },
+            {
+                "operatorId": "",
+                "operatorName": "",
+                "timeStamp": "2024-05-16T06:00:09.934Z",
+                "action": "",
+                "text": "",
+                "activityName": "",
+                "activityInformation": "",
+                "activityNotes": "",
+                "signal": "Clearing",
+                "subSignal": "AwaitingResponse"
+            },
+            {
+                "operatorId": "",
+                "operatorName": "",
+                "timeStamp": "2024-05-16T06:00:18.262Z",
+                "action": "",
+                "text": "",
+                "activityName": "",
+                "activityInformation": "",
+                "activityNotes": "",
+                "signal": "Clearing",
+                "subSignal": "Pass"
+            },
+            {
+                "operatorId": "",
+                "operatorName": "",
+                "timeStamp": "2024-05-16T06:00:18.262Z",
+                "action": "",
+                "text": "",
+                "activityName": "",
+                "activityInformation": "",
+                "activityNotes": "",
+                "signal": "InstructionCompleted",
+                "subSignal": "InstructionCompleted"
+            }
+        ],
+        "appliedStandingInstruction": "",
+        "crossBorderPayment": "",
+        "virtualReference": "",
+        "localInstrumentCode": "",
+        "sapLegalEntity": "3724",
+        "clearingChannelDomain": "IN_RTGS",
+        "gpsOpsStatusText": "Completed",
+        "clientStatusText": "Completed",
+        "pDEIndicator": "",
+        "pDMIndicator": "",
+        "jPMRole": "DPSP",
+        "jPMCustomerName": "Ordering Customer Name",
+        "jPMCustomerAccountNumber": "1000000343",
+        "sensitiveClient": "",
+        "additionalBranches": [
+            {
+                "branchId": "648",
+                "sapLegalEntity": "3724",
+                "branchRole": "Clearing Branch"
+            },
+            {
+                "branchId": "648",
+                "sapLegalEntity": "3724",
+                "branchRole": "Processing Branch"
+            }
+        ],
+        "globalAccessClientId": "OFSAPAC",
+        "structuredRemittanceInfo": [
+            {
+                "creditorReferenceType": "",
+                "creditReferenceIssuer": "",
+                "additionalRemittanceInformation": [],
+                "remittanceOutputType": "",
+                "remittanceReference": {},
+                "taxRemittance": {
+                    "record": []
+                },
+                "garnishmentRemittance": {}
+            }
+        ],
+        "paymentRelatedReference": [
+            {
+                "domain": "CORR_BANK_MESSAGE_ID",
+                "value": ""
+            },
+            {
+                "domain": "REMITTANCE_INDICATOR",
+                "value": "Y"
+            },
+            {
+                "domain": "REMITTANCE_CAPTURE_ENGINE",
+                "value": "0000154749cb7019"
+            },
+            {
+                "domain": "SEND_TO_CLEARING_DATE",
+                "value": "2024-05-16"
+            },
+            {
+                "domain": "CLEARING_SETTLEMENT_DATE",
+                "value": ""
+            },
+            {
+                "domain": "RECEIVED_FROM_CLEARING_DATE",
+                "value": ""
+            },
+            {
+                "domain": "ROOT_BUSINESS_ENTITY",
+                "value": "eb92f161-x00x-473e-0000-aea4507ee1ce"
+            }
+        ],
+        "paymentMandateDetails": {
+            "mandateIdentification": "",
+            "derivedMandateCoreReferenceText": "",
+            "sourceType": "",
+            "mandateStatus": "",
+            "amendmentIndicator": false,
+            "preNotificationIdentification": "",
+            "mandateReason": "",
+            "signature": "",
+            "mandateFrequencyPeriod": "",
+            "trackingDays": ""
+        },
+        "settlementCycle": "CHASH13767759140",
+        "associatedFileDetails": [],
+        "instructionId": "CHASH13767759140",
+        "clearingMessageId": "0000154749cb7019",
+        "postingIdentifier": "",
+        "UETR": "",
+        "Sla": "",
+        "paymentSubType": "DLCR",
+        "headerMessageIdentification": "0808654ab8517019",
+        "payrollIndicator": "N",
+        "confidentialInstruction": "",
+        "batchDetails": [
+            {
+                "batchReference": "0808654ab8517019",
+                "batchIdentification": "14SHXWG9RHNX",
+                "batchType": "CLIENT"
+            }
+        ],
+        "sourceFlow": "P3-GRAPHITE-NONRTP",
+        "originalReceiver": "",
+        "executionStartTime": "2024-05-16T05:59:58.443Z",
+        "executionEndTime": "2024-05-16T18:29:00.000Z",
+        "debitBicOrAba": "CHASINBX",
+        "creditBicOrAba": ""
+    }
+}
